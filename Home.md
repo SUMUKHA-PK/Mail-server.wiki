@@ -1,0 +1,6 @@
+Welcome to the Mail-server wiki!
+
+
+27-9-18 Discussed on functions and features
+28-9-18 Installed mysql, ran first program in C to test mysql
+        Compile by g++ test.cpp -lmysqlcppconn
